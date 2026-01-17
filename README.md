@@ -1,4 +1,4 @@
-# 🛡️ Blue Team Resolucion de maquinas - James Rosario Diaz
+# 🛡️ Resolucion de maquinas Blue Team - James Rosario Diaz
 
 Este repositorio esta hecho para documentar la resolucion de **maquinas y laboratorios enfocados en la parte defensiva**, enfocados en el Blue team, Soc y forensics. Estas son maquinas en 
 entornos controlados.
